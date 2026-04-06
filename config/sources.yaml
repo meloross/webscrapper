@@ -1,0 +1,20 @@
+# Configure each state's UCC source and HTML selectors.
+# Many states need session/search-form interaction. Start with states that expose table listings.
+
+FL:
+  list_url: "https://example.com/fl/ucc-filings"
+  list_selector: "table.ucc-table tbody tr"
+  field_selectors:
+    client_name: "td:nth-child(1)"
+    business_name: "td:nth-child(2)"
+    filing_date: "td:nth-child(3)"
+    contact_block: "td:nth-child(4)"
+
+TX:
+  list_url: "https://example.com/tx/ucc-filings"
+  list_selector: "table tbody tr"
+  field_selectors:
+    client_name: "td:nth-child(1)"
+    business_name: "td:nth-child(2)"
+    filing_date: "td:nth-child(3)"
+    contact_block: "td:nth-child(4)"
